@@ -1,0 +1,8 @@
+{
+  "name": "job-application-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack job search pipeline and application tracker",
+  "scripts": {"start": "node apps/api/server.js", "dev": "node apps/api/server.js", "test": "node --test", "test:watch": "node --test --watch"},
+  "engines": {"node": ">=20"}
+}

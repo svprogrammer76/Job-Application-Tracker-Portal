@@ -1,0 +1,5 @@
+node_modules/
+apps/api/data/*.json
+apps/api/uploads/*
+!.gitkeep
+.env
